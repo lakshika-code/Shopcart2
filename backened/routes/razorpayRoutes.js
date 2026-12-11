@@ -6,7 +6,7 @@ const router = express.Router();
 const {
   createPaymentOrder,
   verifyPayment,
-} = require("../controller/razorpayController");
+} = require("../controller/razorpaycontroller");
 
 // Import authentication middleware
 const authMiddleware = require("../middleware/authmiddleware");
