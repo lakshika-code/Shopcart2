@@ -8,7 +8,7 @@ const {
   getOrderById,
   getAdminOrderById,
   getAllOrders,
-} = require("../controller/orderController");
+} = require("../controller/ordercontroller");
 
 const authmiddleware = require("../middleware/authmiddleware");
 const adminMiddleware = require("../middleware/adminmiddleware");
