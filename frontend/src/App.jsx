@@ -22,7 +22,7 @@ import ChatBot from "./pages/ChatBot";
 // Admin Pages
 import AdminDashboard from "./pages/AdminDashboard";
 import AdminProducts from "./pages/AdminProduct";
-import AddProduct from "./pages/Addproduct";
+import AddProduct from "./pages/AddProduct";
 import EditProduct from "./pages/EditProduct";
 import AdminOrders from "./pages/AdminOrder";
 import AdminOrderDetails from "./pages/AdminOrderDetails";
