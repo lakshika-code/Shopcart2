@@ -75,7 +75,7 @@ const cartRoutes = require("./routes/cartRoutes");
 const orderRoutes = require("./routes/orderRoutes");
 const wishlistRoutes = require("./routes/wishlistRoutes");
 const razorpayRoutes = require("./routes/razorpayRoutes");
-const chatbotRoutes = require("./routes/chatBotRoutes");
+
 
 app.use("/api/auth", authRoutes);
 app.use("/api/products", productRoutes);
@@ -84,7 +84,6 @@ app.use("/api/cart", cartRoutes);
 app.use("/api/orders", orderRoutes);
 app.use("/api/wishlist", wishlistRoutes);
 app.use("/api/razorpay",razorpayRoutes);
-app.use("/api/chatbot",chatbotRoutes);
 
 // ===============================
 // Start Server
