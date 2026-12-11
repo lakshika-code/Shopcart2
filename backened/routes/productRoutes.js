@@ -3,7 +3,7 @@ const express = require("express");
 const router = express.Router();
 
 const mongoose = require("mongoose");
-const Product = require("../models/Product");
+const Product = require("../models/product");
 
 const authmiddleware = require("../middleware/authmiddleware");
 const adminmiddleware = require("../middleware/adminmiddleware");
